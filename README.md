@@ -4,7 +4,7 @@ Willkommen zu meinem ersten GitHub-Projekt!
 
 ## Über dieses Projekt
 
-Dieses Projekt wurde erstellt um die Zusammenarbeit mit GitHub zu lernen.
+Dieses Projekt wurde erstellt, um die Zusammenarbeit mit GitHub zu lernen.
 Es zeigt, wie man Änderungen versioniert und Pull Requests öffnet.
 
 ## Erste Schritte
@@ -15,4 +15,4 @@ Es zeigt, wie man Änderungen versioniert und Pull Requests öffnet.
 
 ## Mitwirken
 
-Verbesserungen sind jederzeit wilkommen!
+Verbesserungen sind jederzeit willkommen!
